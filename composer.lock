@@ -278,16 +278,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6"
+                "reference": "50e442af6d8fb558366a3486a89c866c70c6f32d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
-                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
+                "url": "https://api.github.com/repos/symfony/console/zipball/50e442af6d8fb558366a3486a89c866c70c6f32d",
+                "reference": "50e442af6d8fb558366a3486a89c866c70c6f32d",
                 "shasum": ""
             },
             "require": {
@@ -352,7 +352,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v7.4.27"
+                "source": "https://github.com/symfony/console/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -372,8 +372,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T12:39:00+00:00",
-            "published-time": "2026-12-16T08:29:45+00:00"
+            "time": "2026-12-29T11:06:42+00:00",
+            "published-time": "2026-12-30T10:59:18+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -876,16 +876,16 @@
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e"
+                "reference": "9c9f9a7787044e1d216a967ca55de6c623b3d899"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/d39baf11e1cac9723195f1392a80a6ca19faf82e",
-                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e",
+                "url": "https://api.github.com/repos/symfony/string/zipball/9c9f9a7787044e1d216a967ca55de6c623b3d899",
+                "reference": "9c9f9a7787044e1d216a967ca55de6c623b3d899",
                 "shasum": ""
             },
             "require": {
@@ -943,7 +943,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.27"
+                "source": "https://github.com/symfony/string/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -963,8 +963,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T14:11:19+00:00",
-            "published-time": "2026-12-16T08:30:16+00:00"
+            "time": "2026-12-30T09:44:06+00:00",
+            "published-time": "2026-12-30T10:58:58+00:00"
         }
     ],
     "packages-dev": [
@@ -5135,16 +5135,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
+                "reference": "511b276e8536884a669d7b227214cb25a823c073"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
-                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/511b276e8536884a669d7b227214cb25a823c073",
+                "reference": "511b276e8536884a669d7b227214cb25a823c073",
                 "shasum": ""
             },
             "require": {
@@ -5181,7 +5181,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -5201,8 +5201,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T12:29:56+00:00",
-            "published-time": "2026-12-16T08:29:27+00:00"
+            "time": "2026-12-29T04:12:43+00:00",
+            "published-time": "2026-12-30T10:59:27+00:00"
         },
         {
             "name": "symfony/polyfill-php84",
